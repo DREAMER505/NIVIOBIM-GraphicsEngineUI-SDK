@@ -18,10 +18,10 @@ NIVIOBIM-GraphicsEngine-UI-SDK 是 NIVIOBIM 轻量化图形引擎[（NIVIOBIM-Gr
 #### 1. 浏览器直接引入（SDK 产物）
 
 ```html
-<link rel="stylesheet" href="./sdk/ViewerUI-SDK@v2.1.6.css" />
+<link rel="stylesheet" href="./sdk/ViewerUI-SDK@v2.2.0-r c.css" />
 <div id="App"></div>
 <script type="module">
-  import * as UI from './sdk/ViewerUI-SDK@v2.1.6.js';
+  import * as UI from './sdk/ViewerUI-SDK@v2.2.0-rc1.js';
   const app = UI.GUI.Initializer('App');
   // 在这里对接图形引擎实例与业务事件
 </script>
